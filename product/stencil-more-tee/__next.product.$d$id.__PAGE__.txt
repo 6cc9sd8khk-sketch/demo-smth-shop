@@ -1,0 +1,29 @@
+2:"$Sreact.fragment"
+3:"/demo-smth-shop/_next/static/chunks/12zzghlqdi8c5.js"
+4:"/demo-smth-shop/_next/static/chunks/2dupec9pr0nzt.js"
+5:I[39756,["$3","$4"],"default"]
+6:I[37457,["$3","$4"],"default"]
+d:"/demo-smth-shop/_next/static/chunks/0xmaprrz7ljmq.js"
+e:I[96855,["$3","$4","$d"],"default"]
+f:I[97367,["$3","$4"],"OutletBoundary"]
+10:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[97367,["$3","$4"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$3","$4"],"$15"]
+17:I[27201,["$3","$4"],"IconMark"]
+8:X
+8:C
+9:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[[["$","script","0",{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"Stencil MORE tee\",\"sku\":\"stencil-more-tee\",\"description\":\"Stencil MORE tee — футболки в smt shop\",\"color\":\"белый\",\"category\":\"Футболки\",\"image\":[\"https://6cc9sd8khk-sketch.github.io/demo-smth-shop/products/05.jpg\"],\"offers\":{\"@type\":\"Offer\",\"url\":\"https://6cc9sd8khk-sketch.github.io/demo-smth-shop/product/stencil-more-tee\",\"priceCurrency\":\"RUB\",\"price\":2700,\"availability\":\"https://schema.org/InStock\",\"itemCondition\":\"https://schema.org/NewCondition\"}}"}}],["$","script","1",{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Главная\",\"item\":\"https://6cc9sd8khk-sketch.github.io/demo-smth-shop\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Каталог\",\"item\":\"https://6cc9sd8khk-sketch.github.io/demo-smth-shop/catalog\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Футболки\",\"item\":\"https://6cc9sd8khk-sketch.github.io/demo-smth-shop/catalog/futbolki\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Stencil MORE tee\",\"item\":\"https://6cc9sd8khk-sketch.github.io/demo-smth-shop/product/stencil-more-tee\"}]}"}}]],["$","$Le","stencil-more-tee",{"id":"stencil-more-tee","initial":{"id":"stencil-more-tee","name":"Stencil MORE tee","cat":"tees","price":2700,"sizes":["XS","S","M","L","XL"],"color":{"name":"white","hex":"#f1efe9"},"gender":["men","women"],"images":["/demo-smth-shop/products/05.jpg"],"details":"","old":3900,"best":true}}]],[["$","script","script-0",{"src":"/demo-smth-shop/_next/static/chunks/0xmaprrz7ljmq.js","async":true}]],["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"id","t":"d","k":"stencil-more-tee","s":[]},"h":131168,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+1:[["children",{"s":"product","h":262208,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":262160,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Stencil MORE tee — купить за 2 700 ₽ | smt shop"}],["$","meta","1",{"name":"description","content":"Stencil MORE tee — футболки, цвет белый. Цена 2 700 ₽ вместо 3 900 ₽. Размеры: XS, S, M, L, XL. Доставка СДЭК по России."}],["$","link","2",{"rel":"canonical","href":"https://6cc9sd8khk-sketch.github.io/demo-smth-shop/product/stencil-more-tee/"}],["$","meta","3",{"property":"og:title","content":"Stencil MORE tee — купить за 2 700 ₽"}],["$","meta","4",{"property":"og:description","content":"Stencil MORE tee — футболки, цвет белый. Цена 2 700 ₽ вместо 3 900 ₽. Размеры: XS, S, M, L, XL. Доставка СДЭК по России."}],["$","meta","5",{"property":"og:url","content":"https://6cc9sd8khk-sketch.github.io/demo-smth-shop/product/stencil-more-tee/"}],["$","meta","6",{"property":"og:site_name","content":"smt shop"}],["$","meta","7",{"property":"og:locale","content":"ru_RU"}],["$","meta","8",{"property":"og:image","content":"https://6cc9sd8khk-sketch.github.io/demo-smth-shop/products/05.jpg"}],["$","meta","9",{"property":"og:type","content":"website"}],["$","meta","10",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","11",{"name":"twitter:title","content":"Stencil MORE tee — купить за 2 700 ₽"}],["$","meta","12",{"name":"twitter:description","content":"Stencil MORE tee — футболки, цвет белый. Цена 2 700 ₽ вместо 3 900 ₽. Размеры: XS, S, M, L, XL. Доставка СДЭК по России."}],["$","meta","13",{"name":"twitter:image","content":"https://6cc9sd8khk-sketch.github.io/demo-smth-shop/products/05.jpg"}],["$","link","14",{"rel":"icon","href":"/demo-smth-shop/icon.svg?icon.3wfzwyeui1uzo.svg","sizes":"any","type":"image/svg+xml"}],["$","$L17","15",{}]]}]}],null]}],null]}],"p":"$@18","v":null,"s":"$9"}},"u":"$@19","b":"IHYMAQaxKU76KFEA2hO39"}
+11:null
+19:true
+9:300
+9:C
+b:"$undefined"
+7:"$undefined"
+18:"$undefined"
+12:"$undefined"

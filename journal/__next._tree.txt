@@ -1,0 +1,8 @@
+:HL["/demo-smth-shop/_next/static/chunks/0b61p7io3zgym.css","style"]
+:HC["/",""]
+:HL["/demo-smth-shop/journal/01.jpg","image"]
+:HL["/demo-smth-shop/journal/02.jpg","image"]
+:HL["/demo-smth-shop/journal/03.jpg","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"journal","h":64,"c":"$Q2"}]]
+0:{"b":"IHYMAQaxKU76KFEA2hO39","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
